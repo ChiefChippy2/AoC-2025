@@ -1,1 +1,1 @@
-time DAY=4 node day4.js
+time DAY=10 node day10.js
